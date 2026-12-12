@@ -75,9 +75,3 @@ Responsible for:
 - Make simulation behaviour reproducible where possible.
 - Keep components modular and extensible.
 
-## Technology Stack
-
-**Status: Undecided**
-
-Technology choices will be documented once the initial implementation direction is established.
-
