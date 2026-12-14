@@ -1,0 +1,80 @@
+
+{
+  "version": "0.1.0",
+  "currency": "PONZI",
+  "exchange": {
+    "name": "Pocket Ponzi Exchange",
+    "status": "experimental",
+    "allow_human_trading": true,
+    "allow_agent_trading": true
+  },
+  "participants": [
+    {
+      "id": "agent_001",
+      "name": "The Optimist",
+      "type": "agent",
+      "balance": 1000
+    },
+    {
+      "id": "agent_002",
+      "name": "The Skeptic",
+      "type": "agent",
+      "balance": 1000
+    },
+    {
+      "id": "user_001",
+      "name": "Human Trader",
+      "type": "human",
+      "balance": 1000
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset_001",
+      "name": "Bottled Air",
+      "description": "Premium air collected from an undisclosed location.",
+      "initial_price": 10,
+      "supply": 100
+    },
+    {
+      "id": "asset_002",
+      "name": "Invisible Gold",
+      "description": "Gold that cannot be seen or physically verified.",
+      "initial_price": 25,
+      "supply": 50
+    },
+    {
+      "id": "asset_003",
+      "name": "Monday Motivation",
+      "description": "A limited collection of motivational energy.",
+      "initial_price": 5,
+      "supply": 200
+    }
+  ],
+  "orders": [
+    {
+      "id": "order_001",
+      "participant_id": "agent_001",
+      "asset_id": "asset_001",
+      "type": "buy",
+      "quantity": 5,
+      "price": 12,
+      "status": "pending"
+    },
+    {
+      "id": "order_002",
+      "participant_id": "agent_002",
+      "asset_id": "asset_001",
+      "type": "sell",
+      "quantity": 3,
+      "price": 11,
+      "status": "pending"
+    }
+  ],
+  "settings": {
+    "trading_enabled": true,
+    "initial_balance": 1000,
+    "allow_negative_balance": false,
+    "allow_negative_supply": false
+  }
+}
